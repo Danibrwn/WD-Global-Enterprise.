@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechHub - Premium Phones & Accessories</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-mobile-alt"></i>
+                    <span>TechHub</span>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#phones">Phones</a></li>
+                        <li><a href="#accessories">Accessories</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section with Video Background -->
+    <section class="hero" id="home">
+        <video autoplay muted loop class="video-background">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-close-up-of-a-modern-smartphone-41359-large.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-content">
+            <h1>Premium Phones & Accessories</h1>
+            <p>Discover the latest iPhones and high-quality accessories at unbeatable prices</p>
+            <a href="#phones" class="cta-button">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Phones Section -->
+    <section id="phones">
+        <div class="container">
+            <div class="section-header">
+                <h2>Latest iPhones</h2>
+                <p>From iPhone 7 to the newest iPhone 17, we have all models available</p>
+            </div>
+            
+            <div class="categories">
+                <button class="category-btn active" data-category="all">All Models</button>
+                <button class="category-btn" data-category="latest">Latest</button>
+                <button class="category-btn" data-category="pro">Pro Models</button>
+                <button class="category-btn" data-category="budget">Budget Friendly</button>
+            </div>
+            
+            <div class="products-grid">
+                <!-- iPhone 17 -->
+                <div class="product-card" data-category="latest">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="iPhone 17">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Latest</div>
+                        <h3 class="product-name">iPhone 17 Pro Max</h3>
+                        <div class="product-price">$1,299</div>
+                        <p class="product-description">The most advanced iPhone with A18 chip, 48MP camera, and all-day battery life.</p>
+                        <a href="https://wa.me/1234567890?text=Hi,%20I'm%20interested%20in%20iPhone%2017%20Pro%20Max" class="whatsapp-button" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Contact on WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- iPhone 16 -->
+                <div class="product-card" data-category="latest pro">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="iPhone 16">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Pro</div>
+                        <h3 class="product-name">iPhone 16 Pro</h3>
+                        <div class="product-price">$1,099</div>
+                        <p class="product-description">Powerful performance with advanced camera system and stunning display.</p>
+                        <a href="https://wa.me/1234567890?text=Hi,%20I'm%20interested%20in%20iPhone%2016%20Pro" class="whatsapp-button" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Contact on WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- iPhone 15 -->
+                <div class="product-card" data-category="pro">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="iPhone 15">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Popular</div>
+                        <h3 class="product-name">iPhone 15</h3>
+                        <div class="product-price">$899</div>
+                        <p class="product-description">Dynamic Island, 48MP Main camera, and all-day battery life.</p>
+                        <a href="https://wa.me/1234567890?text=Hi,%20I'm%20interested%20in%20iPhone%2015" class="whatsapp-button" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Contact on WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- iPhone 14 -->
+                <div class="product-card" data-category="budget">
+                    <div class="product-image">
+                        <img src="image.jpeg" alt="iPhone 14">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Value</div>
+                        <h3 class="product-name">iPhone 14</h3>
+                        <div class="product-price">$699</div>
+                        <p class="product-description">Advanced dual-camera system, A15 Bionic chip, and durable design.</p>
+                        <a href="https://wa.me/1234567890?text=Hi,%20I'm%20interested%20in%20iPhone%2014" class="whatsapp-button" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Contact on WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- iPhone 13 -->
+                <div class="product-card" data-category="budget">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1632661674599-50116bf544db?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="iPhone 13">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Budget</div>
+                        <h3 class="product-name">iPhone 13</h3>
+                        <div class="product-price">$599</div>
+                        <p class="product-description">Great performance with excellent battery life and camera quality.</p>
+                        <a href="https://wa.me/1234567890?text=Hi,%20I'm%20interested%20in%20iPhone%2013" class="whatsapp-button" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Contact on WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- iPhone 12 -->
+                <div class="product-card" data-category="budget">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1632661674599-50116bf544db?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="iPhone 12">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Budget</div>
+                        <h3 class="product-name">iPhone 12</h3>
+                        <div class="product-price">$499</div>
+                        <p class="product-description">5G speed, A14 Bionic chip, and Super Retina XDR display.</p>
+                        <a href="https://wa.me/1234567890?text=Hi,%20I'm%20interested%20in%20iPhone%2012" class="whatsapp-button" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Contact on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accessories Section -->
+    <section id="accessories" style="background-color: #f5f0ff;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Phone Accessories</h2>
+                <p>Enhance your mobile experience with our premium accessories</p>
+            </div>
+            
+            <div class="products-grid">
+                <!-- AirPods -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="AirPods">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Audio</div>
+                        <h3 class="product-name">AirPods Pro</h3>
+                        <div class="product-price">$249</div>
+                        <p class="product-description">Active Noise Cancellation, Adaptive EQ, and sweat resistance.</p>
+                        <a href="https://wa.me/1234567890?text=Hi,%20I'm%20interested%20in%20AirPods%20Pro" class="whatsapp-button" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Contact on WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- JBL Speaker -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="JBL Speaker">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Audio</div>
+                        <h3 class="product-name">JBL Flip 6</h3>
+                        <div class="product-price">$129</div>
+                        <p class="product-description">Portable Bluetooth speaker with powerful sound and waterproof design.</p>
+                        <a href="https://wa.me/1234567890?text=Hi,%20I'm%20interested%20in%20JBL%20Flip%206" class="whatsapp-button" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Contact on WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Wireless Charger -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1629654297296-c82e6d8dbf51?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Wireless Charger">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Charging</div>
+                        <h3 class="product-name">MagSafe Charger</h3>
+                        <div class="product-price">$39</div>
+                        <p class="product-description">Snap on your compatible iPhone for faster wireless charging.</p>
+                        <a href="https://wa.me/1234567890?text=Hi,%20I'm%20interested%20in%20MagSafe%20Charger" class="whatsapp-button" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Contact on WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Phone Case -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1556656793-08538906a9f8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Phone Case">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Protection</div>
+                        <h3 class="product-name">Leather Case</h3>
+                        <div class="product-price">$49</div>
+                        <p class="product-description">Premium leather case that develops a natural patina over time.</p>
+                        <a href="https://wa.me/1234567890?text=Hi,%20I'm%20interested%20in%20Leather%20Case" class="whatsapp-button" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Contact on WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- AirPods Max -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="AirPods Max">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Audio</div>
+                        <h3 class="product-name">AirPods Max</h3>
+                        <div class="product-price">$549</div>
+                        <p class="product-description">Over-ear headphones with high-fidelity audio and noise cancellation.</p>
+                        <a href="https://wa.me/1234567890?text=Hi,%20I'm%20interested%20in%20AirPods%20Max" class="whatsapp-button" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Contact on WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Apple Watch -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1551816230-ef5deaed4a26?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Apple Watch">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Wearables</div>
+                        <h3 class="product-name">Apple Watch Series 9</h3>
+                        <div class="product-price">$399</div>
+                        <p class="product-description">Advanced health monitoring and fitness tracking.</p>
+                        <a href="https://wa.me/1234567890?text=Hi,%20I'm%20interested%20in%20Apple%20Watch%20Series%209" class="whatsapp-button" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Contact on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose TechHub?</h2>
+                <p>We provide the best shopping experience for our customers</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Free Shipping</h3>
+                    <p>Free delivery on all orders over $100</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>1 Year Warranty</h3>
+                    <p>All products come with 1 year warranty</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Round the clock customer support</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-undo-alt"></i>
+                    </div>
+                    <h3>Easy Returns</h3>
+                    <p>30-day return policy for all items</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>TechHub</h3>
+                    <p>Your trusted destination for premium phones and accessories. We offer the latest technology with exceptional customer service.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#phones">Phones</a></li>
+                        <li><a href="#accessories">Accessories</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Tech Street, Digital City</li>
+                        <li><i class="fas fa-phone"></i> +1 (234) 567-8900</li>
+                        <li><i class="fas fa-envelope"></i> info@techhub.com</li>
+                        <li><i class="fab fa-whatsapp"></i> +1 (234) 567-8901</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 TechHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
